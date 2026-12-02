@@ -2,7 +2,7 @@
 # 4-Bit Array Multiplier | Verilog HDL
 
 <p align="center">
-  <b>RTL Design • Digital Logic Design • Functional Verification</b>
+  <b>RTL Design | Digital Logic Design | Functional Verification</b>
 </p>
 
 <p align="center">
